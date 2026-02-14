@@ -13,25 +13,30 @@ class Program
     static void Main()
     {
         PutIntroduction();
-        
-        /* Prompt for name and number */
-        Console.Write("Enter your name: ");
-        string name = Console.ReadLine();
-        Console.Write("Enter a number: ");
-        int number = int.Parse(Console.ReadLine());
-        
-        /* Perform calculation */
-        int result = DoCalculation(number);
-        
-        /* Show calculation result */
-        Console.WriteLine($"\nCalculated result: {result}");
-        if (result > 10)
+        do
         {
-            Console.WriteLine("The result is greater than 10.");
-        }
-        else
-        {
-            Console.WriteLine("The result is 10 or less.");
-        }
+            /* Prompt for name and number */
+            Console.Write("Enter your name: ");
+            string name = Console.ReadLine();
+            Console.Write("Enter a number: ");
+            int number = int.Parse(Console.ReadLine());
+            
+            /* Perform calculation */
+            int result = DoCalculation(number);
+            
+            /* Show calculation result */
+            Console.WriteLine($"\nCalculated result: {result}");
+            if (result > 10)
+            {
+                Console.WriteLine("The result is greater than 10.");
+            }
+            else
+            {
+                Console.WriteLine("The result is 10 or less.");
+            }
+            
+            /* Ask if should run again */
+            Console.Write("\nWould you like to run the program again? (y/n): ");
+        } while (Console.ReadLine().ToUpper().StartsWith("Y"));
     }
 }
