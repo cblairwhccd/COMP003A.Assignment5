@@ -6,6 +6,10 @@ class Program
     {
         Console.WriteLine("Welcome to the Program Organizer!\n");
     }
+    static int DoCalculation(int value)
+    {
+        return 2*value;
+    }
     static void Main()
     {
         PutIntroduction();
@@ -15,5 +19,8 @@ class Program
         string name = Console.ReadLine();
         Console.Write("Enter a number: ");
         int number = int.Parse(Console.ReadLine());
+        
+        /* Perform calculation */
+        int result = DoCalculation(number);
     }
 }
