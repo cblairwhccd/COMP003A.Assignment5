@@ -2,14 +2,19 @@
 
 class Program
 {
+    /* Show program introduction */
+    /* Using method for better program organization */
     static void PutIntroduction()
     {
         Console.WriteLine("Welcome to the Program Organizer!");
     }
+    /* Demonstrates use of a method that performs calculation based on an input parameter */
+    /* `value` only exists in the scope of this method (therefore, it cannot be used in Main) */
     static int DoCalculation(int value)
     {
         return 2*value;
     }
+    /* Program entry point */
     static void Main()
     {
         PutIntroduction();
