@@ -4,7 +4,7 @@ class Program
 {
     static void PutIntroduction()
     {
-        Console.WriteLine("Welcome to the Program Organizer!\n");
+        Console.WriteLine("Welcome to the Program Organizer!");
     }
     static int DoCalculation(int value)
     {
@@ -16,7 +16,7 @@ class Program
         do
         {
             /* Prompt for name and number */
-            Console.Write("Enter your name: ");
+            Console.Write("\nEnter your name: ");
             string name = Console.ReadLine();
             Console.Write("Enter a number: ");
             int number = int.Parse(Console.ReadLine());
@@ -38,5 +38,7 @@ class Program
             /* Ask if should run again */
             Console.Write("\nWould you like to run the program again? (y/n): ");
         } while (Console.ReadLine().ToUpper().StartsWith("Y"));
+
+        Console.WriteLine("\nProgram ended.");
     }
 }
