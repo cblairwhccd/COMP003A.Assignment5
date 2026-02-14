@@ -4,10 +4,16 @@ class Program
 {
     static void PutIntroduction()
     {
-        Console.WriteLine("Welcome to the Program Organizer!");
+        Console.WriteLine("Welcome to the Program Organizer!\n");
     }
     static void Main()
     {
         PutIntroduction();
+        
+        /* Prompt for name and number */
+        Console.Write("Enter your name: ");
+        string name = Console.ReadLine();
+        Console.Write("Enter a number: ");
+        int number = int.Parse(Console.ReadLine());
     }
 }
